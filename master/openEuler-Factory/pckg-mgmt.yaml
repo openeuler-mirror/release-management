@@ -15787,10 +15787,6 @@ packages:
   obs_from: ""
   obs_to: openEuler:Factory
   date: "2026-10-16"
-- name: kf6-kmime
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-10-27"
 - name: python-python-discovery
   obs_from: ""
   obs_to: openEuler:Factory

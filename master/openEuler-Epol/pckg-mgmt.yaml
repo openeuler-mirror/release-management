@@ -8599,6 +8599,10 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Epol
   date: '2025-07-21'
+- name: kf6-kmime
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Epol
+  date: '2026-12-10'
 - name: microdnf
   obs_from: openEuler:Factory
   obs_to: openEuler:Epol
