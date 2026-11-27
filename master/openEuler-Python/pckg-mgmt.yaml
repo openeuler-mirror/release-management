@@ -3199,3 +3199,7 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Python
   date: '2026-11-06'
+- name: python-truststore
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Python
+  date: '2026-11-27'
