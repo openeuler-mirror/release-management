@@ -3819,10 +3819,6 @@ packages:
   obs_from: openEuler:Mainline
   obs_to: openEuler:Mainline
   date: '2022-07-26'
-- name: qgnomeplatform
-  obs_from: openEuler:Mainline
-  obs_to: openEuler:Mainline
-  date: '2022-07-26'
 - name: qperf
   obs_from: openEuler:Mainline
   obs_to: openEuler:Mainline

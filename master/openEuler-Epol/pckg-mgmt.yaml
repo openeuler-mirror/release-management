@@ -1455,10 +1455,6 @@ packages:
   obs_from: openEuler:Epol
   obs_to: openEuler:Epol
   date: '2022-07-26'
-- name: php-pear
-  obs_from: openEuler:Epol
-  obs_to: openEuler:Epol
-  date: '2022-07-26'
 - name: php-pecl-zip
   obs_from: openEuler:Epol
   obs_to: openEuler:Epol
@@ -3483,10 +3479,6 @@ packages:
   obs_from: openEuler:Epol
   obs_to: openEuler:Epol
   date: '2022-07-26'
-- name: system-config-users
-  obs_from: openEuler:Epol
-  obs_to: openEuler:Epol
-  date: '2022-07-26'
 - name: cinnamon
   obs_from: openEuler:Epol
   obs_to: openEuler:Epol
@@ -3692,10 +3684,6 @@ packages:
   obs_to: openEuler:Epol
   date: '2022-07-26'
 - name: python-suds-community
-  obs_from: openEuler:Epol
-  obs_to: openEuler:Epol
-  date: '2022-07-26'
-- name: system-config-users-docs
   obs_from: openEuler:Epol
   obs_to: openEuler:Epol
   date: '2022-07-26'

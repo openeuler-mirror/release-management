@@ -1979,12 +1979,6 @@ packages:
   obs_from: openEuler:Mainline
   obs_to: openEuler:24.03:LTS:Next:Epol
   date: '2026-09-28'
-- name: php-pear
-  source_dir: master
-  destination_dir: openEuler-24.03-LTS-Next
-  obs_from: openEuler:Epol
-  obs_to: openEuler:24.03:LTS:Next:Epol
-  date: '2024-03-08'
 - name: php-pecl-zip
   source_dir: master
   destination_dir: openEuler-24.03-LTS-Next
