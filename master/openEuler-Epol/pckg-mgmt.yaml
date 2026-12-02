@@ -8959,3 +8959,15 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Epol
   date: '2026-11-27'
+- name: FlagTree
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Epol
+  date: '2026-12-02'
+- name: FlagDNN
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Epol
+  date: '2026-12-02'
+- name: FlagFFT
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Epol
+  date: '2026-12-02'
