@@ -902,3 +902,8 @@ release-change:
   changed_packages: FlagAttention FlagAudio FlagQuantum FlagCX libtriton_jit FlagGems
     FlagBLAS FlagSparse FlagTensor FlagScale
   date: 2026-11-27-14-24-57
+- pr: https://gitcode.com/openeuler/release-management/pull/2883
+  description: d673a2b !2883 Add FlagTree, FlagDNN and FlagFFT to EPOL for master,
+    Next and SP4
+  changed_packages: FlagTree FlagDNN FlagFFT
+  date: 2026-12-02-15-34-56
