@@ -15743,18 +15743,6 @@ packages:
   obs_from: ''
   obs_to: openEuler:Factory
   date: '2026-08-26'
-- name: FlagDNN
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-08-28"
-- name: FlagTree
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-08-28"
-- name: FlagFFT
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-08-28"
 - name: goose
   obs_from: ""
   obs_to: openEuler:Factory
