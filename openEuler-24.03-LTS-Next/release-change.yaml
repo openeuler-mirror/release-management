@@ -907,3 +907,7 @@ release-change:
     Next and SP4
   changed_packages: FlagTree FlagDNN FlagFFT
   date: 2026-12-02-15-34-56
+- pr: https://gitcode.com/openeuler/release-management/pull/2885
+  description: d546193 !2885 add scx to 24.03-LTS-Next epol
+  changed_packages: scx
+  date: 2026-12-02-16-12-53
