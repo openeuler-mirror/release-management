@@ -3523,6 +3523,10 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Mainline
   date: '2025-04-21'
+- name: postgresql-19
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Mainline
+  date: '2026-12-04'
 - name: pptp
   obs_from: openEuler:Mainline
   obs_to: openEuler:Mainline
