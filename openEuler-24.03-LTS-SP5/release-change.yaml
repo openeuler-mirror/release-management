@@ -1,1 +1,5 @@
-release-change: []
+release-change:
+- pr: https://gitcode.com/openeuler/release-management/pull/2889
+  description: b271218 !2889 Add syskits to openEuler-24.03-LTS-SP5 Everything
+  changed_packages: syskits
+  date: 2026-12-04-11-13-14
