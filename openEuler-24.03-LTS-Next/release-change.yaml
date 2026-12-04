@@ -911,3 +911,7 @@ release-change:
   description: d546193 !2885 add scx to 24.03-LTS-Next epol
   changed_packages: scx
   date: 2026-12-02-16-12-53
+- pr: https://gitcode.com/openeuler/release-management/pull/2888
+  description: 9f58617 !2888 promote postgresql-19 over postgresl-17 for future releases
+  changed_packages: postgresql-19 postgresql-17
+  date: 2026-12-04-10-56-24

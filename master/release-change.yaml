@@ -3228,3 +3228,7 @@ release-change:
     Next and SP4
   changed_packages: FlagTree FlagDNN FlagFFT
   date: 2026-12-02-15-34-56
+- pr: https://gitcode.com/openeuler/release-management/pull/2888
+  description: 9f58617 !2888 promote postgresql-19 over postgresl-17 for future releases
+  changed_packages: postgresql-19 postgresql-17 postgresql-15
+  date: 2026-12-04-10-56-24
