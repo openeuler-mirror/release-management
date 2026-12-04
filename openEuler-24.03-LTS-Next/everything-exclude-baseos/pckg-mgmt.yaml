@@ -21955,6 +21955,12 @@ packages:
   source_dir: master
   destination_dir: openEuler-24.03-LTS-Next
   date: '2024-11-13'
+- name: kad
+  source_dir: master
+  destination_dir: openEuler-24.03-LTS-Next
+  obs_from: openEuler:Factory
+  obs_to: openEuler:24.03:LTS:Next
+  date: '2026-12-04'
 - name: binutils-2.42
   source_dir: master
   destination_dir: openEuler-24.03-LTS-Next
