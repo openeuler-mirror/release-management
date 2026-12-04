@@ -2027,6 +2027,12 @@ packages:
   obs_from: openEuler:Epol
   obs_to: openEuler:24.03:LTS:Next:Epol
   date: '2025-05-09'
+- name: postgresql-19
+  source_dir: master
+  destination_dir: openEuler-24.03-LTS-Next
+  obs_from: openEuler:Epol
+  obs_to: openEuler:24.03:LTS:Next:Epol
+  date: '2026-12-04'
 - name: predixy
   source_dir: master
   destination_dir: openEuler-24.03-LTS-Next

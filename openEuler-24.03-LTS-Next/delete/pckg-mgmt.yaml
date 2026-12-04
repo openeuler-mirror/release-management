@@ -265,3 +265,4 @@ packages:
 - name: qgnomeplatform
 - name: python-roman-numerals-py
 - name: php-pear
+- name: postgresql-17

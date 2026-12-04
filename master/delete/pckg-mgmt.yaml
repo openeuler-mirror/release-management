@@ -1286,3 +1286,5 @@ packages:
   - name: system-config-users
   - name: system-config-users-docs
   - name: php-pear
+  - name: postgresql-15
+  - name: postgresql-17
