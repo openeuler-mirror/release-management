@@ -61,6 +61,7 @@ openEuler 24.03 LTS SP5 是基于6.6内核的LTS版本（参见[版本生命周�
 |[2643](https://atomgit.com/openeuler/release-management/issues/2643)|gzip：海光C86-4G/H平台gzip性能优化|Developing|sig-Base-service|[@zhuchao576991830](https://atomgit.com/zhuchao576991830)|ISO|gzip|
 |[2648](https://atomgit.com/openeuler/release-management/issues/2648)|基于海光平台的snappy压缩库性能优化|Accepted|sig-Base-service|[@MaMaodi](https://atomgit.com/MaMaodi)|ISO|snappy|
 |[2649](https://atomgit.com/openeuler/release-management/issues/2649)|基于海光平台的zstd压缩库性能优化|Testing|sig-Base-service|[@MaMaodi](https://atomgit.com/MaMaodi)|ISO|zstd|
+|[2677](https://atomgit.com/openeuler/release-management/issues/2677)|引入 syskits 3.3.13-2 基础命令工具集及结构化数据管线能力|Testing|sig-MCP-Tools-Ecosystem|[@chr2301137125](https://atomgit.com/chr2301137125)|Everything|syskits|
 
 
 # 需求/特性反馈基本流程 <br />
