@@ -15839,3 +15839,11 @@ packages:
   obs_from: ""
   obs_to: openEuler:Factory
   date: "2026-11-23"
+- name: iotop-c
+  obs_from: ""
+  obs_to: openEuler:Factory
+  date: "2026-12-07"
+- name: openplc-runtime
+  obs_from: ""
+  obs_to: openEuler:Factory
+  date: "2026-12-07"
