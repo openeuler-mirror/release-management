@@ -62,6 +62,14 @@ openEuler 24.03 LTS SP5 是基于6.6内核的LTS版本（参见[版本生命周�
 |[2648](https://atomgit.com/openeuler/release-management/issues/2648)|基于海光平台的snappy压缩库性能优化|Accepted|sig-Base-service|[@MaMaodi](https://atomgit.com/MaMaodi)|ISO|snappy|
 |[2649](https://atomgit.com/openeuler/release-management/issues/2649)|基于海光平台的zstd压缩库性能优化|Testing|sig-Base-service|[@MaMaodi](https://atomgit.com/MaMaodi)|ISO|zstd|
 |[2677](https://atomgit.com/openeuler/release-management/issues/2677)|引入 syskits 3.3.13-2 基础命令工具集及结构化数据管线能力|Testing|sig-MCP-Tools-Ecosystem|[@chr2301137125](https://atomgit.com/chr2301137125)|Everything|syskits|
+|[2660](https://atomgit.com/openeuler/release-management/issues/2660)|【openEuler 24.03 LTS SP5】支持鲲鹏超节点千级节点百TB级内存池高性能KVCache访问|Developing|sig-yuanrong|[@ougongchang](https://atomgit.com/ougongchang)|EPOL|yuanrong-datasystem|
+|[2661](https://atomgit.com/openeuler/release-management/issues/2661)|【openEuler 24.03 LTS SP5】RAM-A支持Agent语义映射与KVC协同调度|Developing|sig-Intelligence|[@xtchen](https://atomgit.com/xtchen),[@vanient9gap](https://atomgit.com/vanient9gap)|EPOL|RAM-A|
+|[2662](https://atomgit.com/openeuler/release-management/issues/2662)|【openEuler 24.03 LTS SP5】openEuler兼容oGMemory记忆系统，支持动态图谱与混合检索；支持数据引用与按需引入|Developing|openGauss|[@Jonathan666](https://atomgit.com/Jonathan666)|社区协同|oGMemory|
+|[2663](https://atomgit.com/openeuler/release-management/issues/2663)|【openEuler 24.03 LTS SP5】可观测系统框架：构建基于进程/文件/网络等系统接口的Agent旁路可观测系统，导出标准OpenTelemetry接口到管理面对接普罗等运维系统使用，并支持内核态治理管控、动态更新|Developing|sig-intelligence|[@yaozhenhe](https://atomgit.com/yaozhenhe)|EPOL|AcTrail|
+|[2664](https://atomgit.com/openeuler/release-management/issues/2664)|【openEuler 24.03 LTS SP5】AgentMoss全链路行为监控|Developing|sig-intelligence|[@kenhkl](https://atomgit.com/kenhkl),[@smartwangwang](https://atomgit.com/smartwangwang)|EPOL|AgentMoss,AgentSecurity|
+|[2665](https://atomgit.com/openeuler/release-management/issues/2665)|【openEuler 24.03 LTS SP5】AgentCensor 安全护栏和隐私保护|Developing|sig-DevStation|[@coco12373](https://atomgit.com/coco12373)|EPOL|AgentCensor|
+|[2666](https://atomgit.com/openeuler/release-management/issues/2666)|【openEuler 24.03 LTS SP5】支持Agent亲和的文件系统可回滚能力|Developing|sig-kernel|[@yubo-liu1](https://atomgit.com/yubo-liu1),[@mingrui-liu](https://atomgit.com/mingrui-liu)|EPOL|kernel|
+
 
 
 # 需求/特性反馈基本流程 <br />
