@@ -5315,3 +5315,7 @@ packages:
   source_dir: openEuler-24.03-LTS-Next
   destination_dir: openEuler-24.03-LTS-SP5
   date: '2026-12-09'
+- name: scx
+  source_dir: openEuler-24.03-LTS-Next
+  destination_dir: openEuler-24.03-LTS-SP5
+  date: '2026-12-10'
