@@ -12,3 +12,7 @@ release-change:
   description: 25c64be !2896 Add yuanrong-datasystem to openEuler-24.03-LTS-SP5 EPOL
   changed_packages: yuanrong-datasystem
   date: 2026-12-10-09-15-27
+- pr: https://gitcode.com/openeuler/release-management/pull/2898
+  description: 084a814 !2898 add scx to 24.03-LTS-SP5 epol
+  changed_packages: scx
+  date: 2026-12-10-17-30-27
