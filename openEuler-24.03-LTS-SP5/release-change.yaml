@@ -8,3 +8,7 @@ release-change:
     Everything
   changed_packages: kad
   date: 2026-12-04-17-43-35
+- pr: https://gitcode.com/openeuler/release-management/pull/2896
+  description: 25c64be !2896 Add yuanrong-datasystem to openEuler-24.03-LTS-SP5 EPOL
+  changed_packages: yuanrong-datasystem
+  date: 2026-12-10-09-15-27
