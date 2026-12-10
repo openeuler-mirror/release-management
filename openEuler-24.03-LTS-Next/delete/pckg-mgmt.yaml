@@ -266,3 +266,4 @@ packages:
 - name: python-roman-numerals-py
 - name: php-pear
 - name: postgresql-17
+- name: sysmaster
