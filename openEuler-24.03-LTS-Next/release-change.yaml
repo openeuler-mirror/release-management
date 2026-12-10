@@ -920,3 +920,7 @@ release-change:
     Everything
   changed_packages: kad
   date: 2026-12-04-17-43-35
+- pr: https://gitcode.com/openeuler/release-management/pull/2890
+  description: c9bf2d4 !2890 remove sysmaster from openEuler-24.03-LTS-Next
+  changed_packages: sysmaster
+  date: 2026-12-10-09-16-17
