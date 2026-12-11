@@ -15007,3 +15007,7 @@ packages:
   source_dir: openEuler-24.03-LTS-Next
   destination_dir: openEuler-24.03-LTS-SP5
   date: '2026-12-04'
+- name: ubwatch
+  source_dir: openEuler-24.03-LTS-Next
+  destination_dir: openEuler-24.03-LTS-SP5
+  date: '2026-12-11'

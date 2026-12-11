@@ -15843,10 +15843,6 @@ packages:
   obs_from: ""
   obs_to: openEuler:Factory
   date: "2026-12-07"
-- name: ubwatch
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-12-08"
 - name: hllc
   obs_from: ""
   obs_to: openEuler:Factory
