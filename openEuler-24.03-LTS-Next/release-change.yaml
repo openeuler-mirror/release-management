@@ -924,3 +924,7 @@ release-change:
   description: c9bf2d4 !2890 remove sysmaster from openEuler-24.03-LTS-Next
   changed_packages: sysmaster
   date: 2026-12-10-09-16-17
+- pr: https://gitcode.com/openeuler/release-management/pull/2899
+  description: ae9ebc7 !2899 [新增包] 将 ubwatch 纳入 openEuler 24.03 LTS Next 和 SP5
+  changed_packages: ubwatch
+  date: 2026-12-11-18-09-29

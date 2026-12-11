@@ -16,3 +16,7 @@ release-change:
   description: 084a814 !2898 add scx to 24.03-LTS-SP5 epol
   changed_packages: scx
   date: 2026-12-10-17-30-27
+- pr: https://gitcode.com/openeuler/release-management/pull/2899
+  description: ae9ebc7 !2899 [新增包] 将 ubwatch 纳入 openEuler 24.03 LTS Next 和 SP5
+  changed_packages: ubwatch
+  date: 2026-12-11-18-09-29

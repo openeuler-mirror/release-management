@@ -3232,3 +3232,7 @@ release-change:
   description: 9f58617 !2888 promote postgresql-19 over postgresl-17 for future releases
   changed_packages: postgresql-19 postgresql-17 postgresql-15
   date: 2026-12-04-10-56-24
+- pr: https://gitcode.com/openeuler/release-management/pull/2899
+  description: ae9ebc7 !2899 [新增包] 将 ubwatch 纳入 openEuler 24.03 LTS Next 和 SP5
+  changed_packages: ubwatch
+  date: 2026-12-11-18-09-29
