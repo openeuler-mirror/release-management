@@ -5955,3 +5955,7 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Mainline
   date: '2026-11-26'
+- name: ubwatch
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Mainline
+  date: '2026-12-11'
