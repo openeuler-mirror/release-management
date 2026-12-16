@@ -5319,3 +5319,15 @@ packages:
   source_dir: openEuler-24.03-LTS-Next
   destination_dir: openEuler-24.03-LTS-SP5
   date: '2026-12-10'
+- name: FlagDNN
+  source_dir: openEuler-24.03-LTS-Next
+  destination_dir: openEuler-24.03-LTS-SP5
+  date: '2026-12-16'
+- name: FlagFFT
+  source_dir: openEuler-24.03-LTS-Next
+  destination_dir: openEuler-24.03-LTS-SP5
+  date: '2026-12-16'
+- name: FlagTree
+  source_dir: openEuler-24.03-LTS-Next
+  destination_dir: openEuler-24.03-LTS-SP5
+  date: '2026-12-16'
