@@ -15847,7 +15847,3 @@ packages:
   obs_from: ""
   obs_to: openEuler:Factory
   date: "2026-12-09"
-- name: AgentCensor
-  obs_from: ""
-  obs_to: openEuler:Factory
-  date: "2026-12-15"
