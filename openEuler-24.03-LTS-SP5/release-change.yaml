@@ -25,3 +25,7 @@ release-change:
     24.03 LTS SP5 EPOL'
   changed_packages: FlagDNN FlagFFT FlagTree
   date: 2026-12-16-19-42-13
+- pr: https://gitcode.com/openeuler/release-management/pull/2906
+  description: 618e2b1 !2906 remove hadoop  from openEuler-24.03-LTS-SP5
+  changed_packages: hadoop
+  date: 2026-12-21-16-04-36
