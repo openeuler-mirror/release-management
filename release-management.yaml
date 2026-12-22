@@ -325,7 +325,7 @@ release:
   - Jeff_GUO
   - zhu-yuncheng
 
- - branch: openEuler-24.03-LTS-SP5
+- branch: openEuler-24.03-LTS-SP5
   community:
   - src-openeuler
   frozen: true
