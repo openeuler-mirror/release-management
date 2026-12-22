@@ -324,3 +324,22 @@ release:
   - Jingwiw
   - Jeff_GUO
   - zhu-yuncheng
+
+- branch: openEuler-24.03-LTS-SP5
+  community:
+  - src-openeuler
+  frozen: true
+  owner_atomgit:
+  - solarhu
+  - yaqiangchen
+  - paul-huang
+  - gitee-cmd
+  - zengwefeng
+  - Smars
+  - hekeyi
+  - yeqinglong01
+  - SmallPegasus
+  - disnight
+  - Jingwiw
+  - Jeff_GUO
+  - zhu-yuncheng
