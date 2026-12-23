@@ -29,3 +29,7 @@ release-change:
   description: 618e2b1 !2906 remove hadoop  from openEuler-24.03-LTS-SP5
   changed_packages: hadoop
   date: 2026-12-21-16-04-36
+- pr: https://gitcode.com/openeuler/release-management/pull/2916
+  description: '4ca6d30 !2916 【轻量级 PR】：update: 更新文件 release-plan.md'
+  changed_packages: etipc
+  date: 2026-12-23-16-45-20

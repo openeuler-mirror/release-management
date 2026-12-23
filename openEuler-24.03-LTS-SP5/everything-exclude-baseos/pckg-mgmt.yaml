@@ -14907,10 +14907,6 @@ packages:
   source_dir: openEuler-24.03-LTS-Next
   destination_dir: openEuler-24.03-LTS-SP5
   date: '2026-11-30'
-- name: etipc
-  source_dir: openEuler-24.03-LTS-Next
-  destination_dir: openEuler-24.03-LTS-SP5
-  date: '2026-11-30'
 - name: ub-pkg-manager
   source_dir: openEuler-24.03-LTS-Next
   destination_dir: openEuler-24.03-LTS-SP5
