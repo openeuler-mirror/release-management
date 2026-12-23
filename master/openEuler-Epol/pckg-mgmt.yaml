@@ -8975,3 +8975,7 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Epol
   date: '2026-12-16'
+- name: python-runs
+  obs_from: openEuler:Epol
+  obs_to: openEuler:Epol
+  date: '2026-12-23'
