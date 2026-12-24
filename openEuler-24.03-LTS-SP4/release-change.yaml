@@ -145,3 +145,7 @@ release-change:
     Next and SP4
   changed_packages: FlagTree FlagDNN FlagFFT
   date: 2026-12-02-15-34-56
+- pr: https://gitcode.com/openeuler/release-management/pull/2910
+  description: 5c1926e !2910 add ubfm to openEuler-2403-LTS-SP3 and openEuler-24.03-LTS-SP4
+  changed_packages: ubfm
+  date: 2026-12-24-14-18-08

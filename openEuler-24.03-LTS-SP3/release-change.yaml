@@ -171,3 +171,7 @@ release-change:
   description: 599cbe1 !2802 add ubs-atomic to openEuler-24.03-LTS-SP3
   changed_packages: ubs-atomic
   date: 2026-09-24-15-41-02
+- pr: https://gitcode.com/openeuler/release-management/pull/2910
+  description: 5c1926e !2910 add ubfm to openEuler-2403-LTS-SP3 and openEuler-24.03-LTS-SP4
+  changed_packages: ubfm
+  date: 2026-12-24-14-18-08
