@@ -138,6 +138,9 @@ branch:
   - Multi-Version_OpenStack-Antelope_openEuler-24.03-LTS-SP2
   - Multi-Version_OpenStack-Antelope_openEuler-24.03-LTS-SP3
   - Multi-Version_OpenStack-Antelope_openEuler-24.03-LTS-SP4
+  - Multi-Version_OpenStack-Antelope_openEuler-24.03-LTS-SP5
+  Multi-Version_OpenStack-Gazpacho_openEuler-24.03-LTS-Next:
+  - Multi-Version_OpenStack-Gazpacho_openEuler-24.03-LTS-SP5
   Multi-Version_NestOS-For-Container_openEuler-22.03-LTS-Next:
   - Multi-Version_NestOS-For-Container_openEuler-22.03-LTS-SP3
   - Multi-Version_NestOS-For-Container_openEuler-22.03-LTS-SP4
