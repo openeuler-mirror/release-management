@@ -5959,3 +5959,7 @@ packages:
   obs_from: openEuler:Factory
   obs_to: openEuler:Mainline
   date: '2026-12-11'
+- name: hllc
+  obs_from: openEuler:Factory
+  obs_to: openEuler:Mainline
+  date: '2026-12-29'
