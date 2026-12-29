@@ -3236,3 +3236,7 @@ release-change:
   description: ae9ebc7 !2899 [新增包] 将 ubwatch 纳入 openEuler 24.03 LTS Next 和 SP5
   changed_packages: ubwatch
   date: 2026-12-11-18-09-29
+- pr: https://gitcode.com/openeuler/release-management/pull/2922
+  description: 1d41cf3 !2922 [新增包] 将 hllc 纳入 openEuler 24.03 LTS Next
+  changed_packages: hllc
+  date: 2026-12-29-18-06-17
