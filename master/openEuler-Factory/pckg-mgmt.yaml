@@ -15839,3 +15839,7 @@ packages:
   obs_from: ""
   obs_to: openEuler:Factory
   date: "2026-12-07"
+- name: perl-Crypt-SysRandom
+  obs_from: ""
+  obs_to: openEuler:Factory
+  date: "2026-12-30"
