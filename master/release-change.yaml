@@ -3240,3 +3240,7 @@ release-change:
   description: 1d41cf3 !2922 [新增包] 将 hllc 纳入 openEuler 24.03 LTS Next
   changed_packages: hllc
   date: 2026-12-29-18-06-17
+- pr: https://gitcode.com/openeuler/release-management/pull/2923
+  description: 49df516 !2923 move perl-Crypt-SysRandom from factory to openEuler-Perl
+  changed_packages: perl-Crypt-SysRandom
+  date: 2026-12-31-15-21-34
